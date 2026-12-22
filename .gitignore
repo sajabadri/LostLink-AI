@@ -1,0 +1,11 @@
+dist/
+node_modules/
+.openai/
+.wrangler/
+wrangler.toml
+.env*
+.dev.vars*
+*.sqlite*
+*.zip
+*.mp4
+.DS_Store
